@@ -1,0 +1,122 @@
+:root {
+  --bg: #f4efe6;
+  --panel: rgba(255, 252, 245, 0.88);
+  --ink: #1f2933;
+  --muted: #52606d;
+  --accent: #b84c2a;
+  --accent-dark: #8c351c;
+  --line: rgba(31, 41, 51, 0.12);
+  --hero: linear-gradient(135deg, #f8dfb8 0%, #f3efe7 45%, #d8e7eb 100%);
+}
+
+body {
+  font-family: "Segoe UI", "PingFang SC", sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at top left, rgba(184, 76, 42, 0.08), transparent 30%),
+    radial-gradient(circle at bottom right, rgba(32, 137, 169, 0.08), transparent 24%),
+    var(--bg);
+}
+
+.hero {
+  background: var(--hero);
+  border-bottom: 1px solid var(--line);
+}
+
+.panel {
+  background: var(--panel);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  box-shadow: 0 10px 30px rgba(31, 41, 51, 0.08);
+}
+
+.section-title {
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.car-card {
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  overflow: hidden;
+  background: #fff;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.car-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 26px rgba(31, 41, 51, 0.1);
+}
+
+.car-image {
+  height: 180px;
+  width: 100%;
+  object-fit: cover;
+  background: #ece8de;
+}
+
+.reason-chip {
+  display: inline-block;
+  padding: 0.25rem 0.55rem;
+  border-radius: 999px;
+  background: rgba(184, 76, 42, 0.12);
+  color: var(--accent-dark);
+  font-size: 0.85rem;
+}
+
+.metric {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.btn-accent {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+.btn-accent:hover {
+  background: var(--accent-dark);
+  border-color: var(--accent-dark);
+  color: #fff;
+}
+
+.detail-image {
+  width: 100%;
+  max-height: 380px;
+  object-fit: cover;
+  background: #ece8de;
+}
+
+.history-item {
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.history-item:last-child {
+  border-bottom: 0;
+}
+
+.auth-shell {
+  min-height: 100vh;
+  background:
+    linear-gradient(120deg, rgba(24, 45, 68, 0.9), rgba(28, 60, 71, 0.84)),
+    radial-gradient(circle at top right, rgba(255, 218, 185, 0.18), transparent 35%);
+}
+
+.auth-card {
+  background: rgba(255, 255, 255, 0.94);
+  border-radius: 24px;
+  box-shadow: 0 18px 50px rgba(15, 23, 42, 0.18);
+}
+
+.auth-aside {
+  color: #f8fafc;
+}
+
+.spec-item {
+  padding: 0.9rem 1rem;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid var(--line);
+}
